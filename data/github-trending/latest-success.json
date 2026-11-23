@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at_utc": "2026-11-23T03:06:30+00:00",
-  "generated_at_taipei": "2026-11-23T11:06:30+08:00",
+  "generated_at_utc": "2026-11-23T03:54:06+00:00",
+  "generated_at_taipei": "2026-11-23T11:54:06+08:00",
   "freshness_policy": {
     "source": "direct HTTPS request from a GitHub-hosted Actions runner to github.com",
     "cache_busting_query_parameter": true,
@@ -17,18 +17,18 @@
     "weekly": {
       "status": "ok",
       "source_url": "https://github.com/trending?since=weekly",
-      "request_url": "https://github.com/trending?since=weekly&_fresh=1795403190504859965-1",
+      "request_url": "https://github.com/trending?since=weekly&_fresh=1795406046195860487-1",
       "attempts": 1,
-      "fetched_at_utc": "2026-11-23T03:06:31+00:00",
-      "fetched_at_taipei": "2026-11-23T11:06:31+08:00",
+      "fetched_at_utc": "2026-11-23T03:54:07+00:00",
+      "fetched_at_taipei": "2026-11-23T11:54:07+08:00",
       "http_status": 200,
       "response_headers": {
-        "date": "Mon, 23 Nov 2026 03:06:31 GMT",
+        "date": "Mon, 23 Nov 2026 03:54:07 GMT",
         "cache-control": "max-age=0, private, must-revalidate",
-        "etag": "W/\"5c76aa288adfeb876930673ffb12c20f\"",
-        "x-github-request-id": "0401:3AB37:B8F06B:F59007:6B03ADB6"
+        "etag": "W/\"3573b8683601552cc8da88f37a44813a\"",
+        "x-github-request-id": "0441:15A861:2F789A:3D299E:6B03B8DE"
       },
-      "html_sha256": "955ae3c90035dc4d21a82956eac5e76cf15b8aac07357658cb845bf2b706c24e",
+      "html_sha256": "231cdfe04f5ce6af3e4b831000e7414db1549507682536fdffd63c7d4d74839d",
       "parsed_repository_cards": 13,
       "items": [
         {
@@ -37,7 +37,7 @@
           "url": "https://github.com/backnotprop/plannotator",
           "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "language": "TypeScript",
-          "total_stars": 14470,
+          "total_stars": 14480,
           "forks": 1432,
           "period_stars": 2815,
           "period_label": "stars this week"
@@ -48,7 +48,7 @@
           "url": "https://github.com/google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
-          "total_stars": 11964,
+          "total_stars": 11979,
           "forks": 1475,
           "period_stars": 2683,
           "period_label": "stars this week"
@@ -59,7 +59,7 @@
           "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
           "description": "Keep your coding agent up to date with the latest web best practices",
           "language": "TypeScript",
-          "total_stars": 10250,
+          "total_stars": 10266,
           "forks": 811,
           "period_stars": 3575,
           "period_label": "stars this week"
@@ -70,8 +70,8 @@
           "url": "https://github.com/alibaba/open-code-review",
           "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
           "language": "Go",
-          "total_stars": 55445,
-          "forks": 4605,
+          "total_stars": 55459,
+          "forks": 4607,
           "period_stars": 3700,
           "period_label": "stars this week"
         },
@@ -81,8 +81,8 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
           "language": "Python",
-          "total_stars": 72827,
-          "forks": 6431,
+          "total_stars": 72854,
+          "forks": 6432,
           "period_stars": 4731,
           "period_label": "stars this week"
         },
@@ -92,7 +92,7 @@
           "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
           "description": "Chrome DevTools for coding agents",
           "language": "TypeScript",
-          "total_stars": 58866,
+          "total_stars": 58879,
           "forks": 4919,
           "period_stars": 2268,
           "period_label": "stars this week"
@@ -103,8 +103,8 @@
           "url": "https://github.com/tradermonty/claude-trading-skills",
           "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
           "language": "Python",
-          "total_stars": 7813,
-          "forks": 1497,
+          "total_stars": 7815,
+          "forks": 1498,
           "period_stars": 2616,
           "period_label": "stars this week"
         },
@@ -114,8 +114,8 @@
           "url": "https://github.com/ag-ui-protocol/ag-ui",
           "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
           "language": "TypeScript",
-          "total_stars": 21221,
-          "forks": 2157,
+          "total_stars": 21231,
+          "forks": 2158,
           "period_stars": 3620,
           "period_label": "stars this week"
         },
@@ -125,7 +125,7 @@
           "url": "https://github.com/meta/astryx",
           "description": "An open source design system that's fully customizable and agent ready",
           "language": "TypeScript",
-          "total_stars": 32272,
+          "total_stars": 32283,
           "forks": 2535,
           "period_stars": 3626,
           "period_label": "stars this week"
@@ -146,18 +146,18 @@
     "monthly": {
       "status": "ok",
       "source_url": "https://github.com/trending?since=monthly",
-      "request_url": "https://github.com/trending?since=monthly&_fresh=1795403191843365510-1",
+      "request_url": "https://github.com/trending?since=monthly&_fresh=1795406047795376808-1",
       "attempts": 1,
-      "fetched_at_utc": "2026-11-23T03:06:33+00:00",
-      "fetched_at_taipei": "2026-11-23T11:06:33+08:00",
+      "fetched_at_utc": "2026-11-23T03:54:08+00:00",
+      "fetched_at_taipei": "2026-11-23T11:54:08+08:00",
       "http_status": 200,
       "response_headers": {
-        "date": "Mon, 23 Nov 2026 03:06:32 GMT",
+        "date": "Mon, 23 Nov 2026 03:54:08 GMT",
         "cache-control": "max-age=0, private, must-revalidate",
-        "etag": "W/\"27fb3cf6e55c7a8346a878f3be5e49c5\"",
-        "x-github-request-id": "0401:3AB37:B8F3D7:F594B5:6B03ADB7"
+        "etag": "W/\"1436d66a581dbdaca6970d659735e854\"",
+        "x-github-request-id": "0441:15A861:2F7D51:3D2FD3:6B03B8DF"
       },
-      "html_sha256": "d0126c4855fc066c149fdbb25bbdd6bd3212373795f1b41f82b5534528a9a36b",
+      "html_sha256": "4ef7c12b835b0877dfa84ad76b34852a17de72c28d82e680257a64727bd65704",
       "parsed_repository_cards": 17,
       "items": [
         {
@@ -166,8 +166,8 @@
           "url": "https://github.com/Nutlope/hallmark",
           "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
           "language": "CSS",
-          "total_stars": 59595,
-          "forks": 3260,
+          "total_stars": 59609,
+          "forks": 3261,
           "period_stars": 29000,
           "period_label": "stars this month"
         },
@@ -177,7 +177,7 @@
           "url": "https://github.com/cloudflare/security-audit-skill",
           "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
           "language": "JavaScript",
-          "total_stars": 77140,
+          "total_stars": 77151,
           "forks": 5199,
           "period_stars": 39307,
           "period_label": "stars this month"
@@ -188,8 +188,8 @@
           "url": "https://github.com/milind-soni/OpenMausBot",
           "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
           "language": "TypeScript",
-          "total_stars": 26884,
-          "forks": 3839,
+          "total_stars": 26896,
+          "forks": 3842,
           "period_stars": 21485,
           "period_label": "stars this month"
         },
@@ -199,8 +199,8 @@
           "url": "https://github.com/pingdotgg/t3code",
           "description": "The best way to control Claude Code, Codex and more from any computer or phone",
           "language": "TypeScript",
-          "total_stars": 72013,
-          "forks": 12154,
+          "total_stars": 72167,
+          "forks": 12164,
           "period_stars": 41514,
           "period_label": "stars this month"
         },
@@ -210,8 +210,8 @@
           "url": "https://github.com/anthropics/skills",
           "description": "Public repository for Agent Skills",
           "language": "Python",
-          "total_stars": 199062,
-          "forks": 23298,
+          "total_stars": 199080,
+          "forks": 23302,
           "period_stars": 16473,
           "period_label": "stars this month"
         },
@@ -221,8 +221,8 @@
           "url": "https://github.com/thedotmack/claude-mem",
           "description": "Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
           "language": "TypeScript",
-          "total_stars": 119109,
-          "forks": 10351,
+          "total_stars": 119119,
+          "forks": 10352,
           "period_stars": 17416,
           "period_label": "stars this month"
         },
@@ -232,7 +232,7 @@
           "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
           "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
           "language": "Python",
-          "total_stars": 8346,
+          "total_stars": 8350,
           "forks": 1523,
           "period_stars": 5773,
           "period_label": "stars this month"
@@ -243,7 +243,7 @@
           "url": "https://github.com/backnotprop/plannotator",
           "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
           "language": "TypeScript",
-          "total_stars": 14470,
+          "total_stars": 14480,
           "forks": 1432,
           "period_stars": 4793,
           "period_label": "stars this month"
@@ -254,8 +254,8 @@
           "url": "https://github.com/HKUDS/DeepTutor",
           "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/ .",
           "language": "Python",
-          "total_stars": 61656,
-          "forks": 7433,
+          "total_stars": 61667,
+          "forks": 7435,
           "period_stars": 19718,
           "period_label": "stars this month"
         },
@@ -265,8 +265,8 @@
           "url": "https://github.com/pbakaus/impeccable",
           "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
           "language": "Rust",
-          "total_stars": 115084,
-          "forks": 6857,
+          "total_stars": 115107,
+          "forks": 6858,
           "period_stars": 30634,
           "period_label": "stars this month"
         }

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "generated_at_utc": "2026-12-21T01:32:39+00:00",
-  "generated_at_taipei": "2026-12-21T09:32:39+08:00",
+  "generated_at_utc": "2026-12-21T02:28:19+00:00",
+  "generated_at_taipei": "2026-12-21T10:28:19+08:00",
   "freshness_policy": {
     "source": "direct HTTPS request from a GitHub-hosted Actions runner to github.com",
     "cache_busting_query_parameter": true,
@@ -17,18 +17,18 @@
     "weekly": {
       "status": "ok",
       "source_url": "https://github.com/trending?since=weekly",
-      "request_url": "https://github.com/trending?since=weekly&_fresh=1797816759114463567-1",
+      "request_url": "https://github.com/trending?since=weekly&_fresh=1797820099496080689-1",
       "attempts": 1,
-      "fetched_at_utc": "2026-12-21T01:32:40+00:00",
-      "fetched_at_taipei": "2026-12-21T09:32:40+08:00",
+      "fetched_at_utc": "2026-12-21T02:28:20+00:00",
+      "fetched_at_taipei": "2026-12-21T10:28:20+08:00",
       "http_status": 200,
       "response_headers": {
-        "date": "Mon, 21 Dec 2026 01:32:40 GMT",
+        "date": "Mon, 21 Dec 2026 02:28:20 GMT",
         "cache-control": "max-age=0, private, must-revalidate",
-        "etag": "W/\"58de8a1cdd6263c3c55f06d4d16aba23\"",
-        "x-github-request-id": "C421:B3E93:1ACC5EA:3A4E72D:6B2881B7"
+        "etag": "W/\"de4b9bac6569e17bd1bfb17c9c1c97f8\"",
+        "x-github-request-id": "3C91:384AB3:BD5E71:DD53E4:6B288EC3"
       },
-      "html_sha256": "49136612e60417dd2257f9f5dc96fad6f790f393b7d636d096dd214d0f382e24",
+      "html_sha256": "674839a6ba940695e156c5bd0b836c7a7119d778a1e6eb7543517a6ee6fe604d",
       "parsed_repository_cards": 15,
       "items": [
         {
@@ -37,8 +37,8 @@
           "url": "https://github.com/BitterSecurity/Decepticon",
           "description": "Autonomous Hacking Agent for Red Team",
           "language": "Python",
-          "total_stars": 21141,
-          "forks": 3556,
+          "total_stars": 21164,
+          "forks": 3559,
           "period_stars": 9491,
           "period_label": "stars this week"
         },
@@ -48,8 +48,8 @@
           "url": "https://github.com/openai/plugins",
           "description": "OpenAI Plugins",
           "language": "JavaScript",
-          "total_stars": 12443,
-          "forks": 1459,
+          "total_stars": 12459,
+          "forks": 1460,
           "period_stars": 3746,
           "period_label": "stars this week"
         },
@@ -59,8 +59,8 @@
           "url": "https://github.com/shanraisshan/claude-code-best-practice",
           "description": "from vibe coding to agentic engineering - practice makes claude perfect",
           "language": "HTML",
-          "total_stars": 74453,
-          "forks": 7213,
+          "total_stars": 74480,
+          "forks": 7214,
           "period_stars": 4495,
           "period_label": "stars this week"
         },
@@ -70,8 +70,8 @@
           "url": "https://github.com/twobirdsfly/Hentai-Park",
           "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
           "language": "TypeScript",
-          "total_stars": 21247,
-          "forks": 2137,
+          "total_stars": 21412,
+          "forks": 2146,
           "period_stars": 10070,
           "period_label": "stars this week"
         },
@@ -81,8 +81,8 @@
           "url": "https://github.com/Ray-lea/Argus",
           "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
           "language": "Rust",
-          "total_stars": 29235,
-          "forks": 970,
+          "total_stars": 29378,
+          "forks": 976,
           "period_stars": 11319,
           "period_label": "stars this week"
         },
@@ -92,8 +92,8 @@
           "url": "https://github.com/Leonxlnx/cinetic",
           "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
           "language": "TypeScript",
-          "total_stars": 6929,
-          "forks": 456,
+          "total_stars": 7051,
+          "forks": 462,
           "period_stars": 4287,
           "period_label": "stars this week"
         },
@@ -103,8 +103,8 @@
           "url": "https://github.com/mksglu/context-mode",
           "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
           "language": "JavaScript",
-          "total_stars": 43245,
-          "forks": 2847,
+          "total_stars": 43287,
+          "forks": 2852,
           "period_stars": 4725,
           "period_label": "stars this week"
         },
@@ -114,7 +114,7 @@
           "url": "https://github.com/abhinavxd/libredesk",
           "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
           "language": "Go",
-          "total_stars": 5605,
+          "total_stars": 5613,
           "forks": 518,
           "period_stars": 1662,
           "period_label": "stars this week"
@@ -125,8 +125,8 @@
           "url": "https://github.com/google-gemini/gemini-skills",
           "description": "Skills for the Gemini API, SDK and model/agent interactions",
           "language": "Python",
-          "total_stars": 7446,
-          "forks": 738,
+          "total_stars": 7462,
+          "forks": 739,
           "period_stars": 2090,
           "period_label": "stars this week"
         },
@@ -136,8 +136,8 @@
           "url": "https://github.com/magnitudedev/magnitude",
           "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
           "language": "Rust",
-          "total_stars": 23409,
-          "forks": 1970,
+          "total_stars": 23438,
+          "forks": 1975,
           "period_stars": 4510,
           "period_label": "stars this week"
         }
@@ -146,18 +146,18 @@
     "monthly": {
       "status": "ok",
       "source_url": "https://github.com/trending?since=monthly",
-      "request_url": "https://github.com/trending?since=monthly&_fresh=1797816760558151399-1",
+      "request_url": "https://github.com/trending?since=monthly&_fresh=1797820100975428411-1",
       "attempts": 1,
-      "fetched_at_utc": "2026-12-21T01:32:41+00:00",
-      "fetched_at_taipei": "2026-12-21T09:32:41+08:00",
+      "fetched_at_utc": "2026-12-21T02:28:22+00:00",
+      "fetched_at_taipei": "2026-12-21T10:28:22+08:00",
       "http_status": 200,
       "response_headers": {
-        "date": "Mon, 21 Dec 2026 01:32:41 GMT",
+        "date": "Mon, 21 Dec 2026 02:28:22 GMT",
         "cache-control": "max-age=0, private, must-revalidate",
-        "etag": "W/\"c1547d5229d32b701df8767c73b7d7fe\"",
-        "x-github-request-id": "C421:B3E93:1ACC692:3A4E814:6B2881B8"
+        "etag": "W/\"690fa281b2ca0c9dbefbc351155ae8c5\"",
+        "x-github-request-id": "3C91:384AB3:BD62A5:DD58D8:6B288EC4"
       },
-      "html_sha256": "6a7d2524252876a7935322feca10f103891b8394288276dd2134765c167ee4c3",
+      "html_sha256": "271f6fd6003445b6f96f0fe3f14ce30ee7853c1e256205daa9f17778c1f61f6a",
       "parsed_repository_cards": 17,
       "items": [
         {
@@ -166,8 +166,8 @@
           "url": "https://github.com/BaaRai/ARTEX",
           "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
           "language": "Go",
-          "total_stars": 47750,
-          "forks": 17216,
+          "total_stars": 47800,
+          "forks": 17238,
           "period_stars": 34850,
           "period_label": "stars this month"
         },
@@ -177,7 +177,7 @@
           "url": "https://github.com/elementalsouls/Claude-BugHunter",
           "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
           "language": "Python",
-          "total_stars": 39956,
+          "total_stars": 39966,
           "forks": 3669,
           "period_stars": 26947,
           "period_label": "stars this month"
@@ -188,8 +188,8 @@
           "url": "https://github.com/openai/plugins",
           "description": "OpenAI Plugins",
           "language": "JavaScript",
-          "total_stars": 12443,
-          "forks": 1459,
+          "total_stars": 12459,
+          "forks": 1460,
           "period_stars": 4445,
           "period_label": "stars this month"
         },
@@ -199,8 +199,8 @@
           "url": "https://github.com/mvanhorn/last30days-skill",
           "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
           "language": "Python",
-          "total_stars": 86198,
-          "forks": 7820,
+          "total_stars": 86209,
+          "forks": 7822,
           "period_stars": 15273,
           "period_label": "stars this month"
         },
@@ -210,8 +210,8 @@
           "url": "https://github.com/stablyai/orca",
           "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
           "language": "TypeScript",
-          "total_stars": 199027,
-          "forks": 12884,
+          "total_stars": 199292,
+          "forks": 12900,
           "period_stars": 68391,
           "period_label": "stars this month"
         },
@@ -221,8 +221,8 @@
           "url": "https://github.com/p-e-w/heretic",
           "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
           "language": "Python",
-          "total_stars": 48880,
-          "forks": 10782,
+          "total_stars": 48910,
+          "forks": 10793,
           "period_stars": 6220,
           "period_label": "stars this month"
         },
@@ -232,8 +232,8 @@
           "url": "https://github.com/pingdotgg/t3code",
           "description": "The best way to control Claude Code, Codex and more from any computer or phone",
           "language": "TypeScript",
-          "total_stars": 106685,
-          "forks": 17814,
+          "total_stars": 106715,
+          "forks": 17817,
           "period_stars": 40056,
           "period_label": "stars this month"
         },
@@ -243,7 +243,7 @@
           "url": "https://github.com/HKUDS/CLI-Anything",
           "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
           "language": "Python",
-          "total_stars": 74994,
+          "total_stars": 75006,
           "forks": 6883,
           "period_stars": 14224,
           "period_label": "stars this month"
@@ -254,8 +254,8 @@
           "url": "https://github.com/cursor/plugins",
           "description": "Cursor plugin specification and official plugins",
           "language": "TypeScript",
-          "total_stars": 26674,
-          "forks": 3054,
+          "total_stars": 26690,
+          "forks": 3057,
           "period_stars": 8997,
           "period_label": "stars this month"
         },
@@ -265,7 +265,7 @@
           "url": "https://github.com/google-labs-code/stitch-skills",
           "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
           "language": "TypeScript",
-          "total_stars": 18576,
+          "total_stars": 18580,
           "forks": 1812,
           "period_stars": 7815,
           "period_label": "stars this month"
